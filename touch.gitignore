@@ -1,0 +1,51 @@
+*.log
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+
+.project
+.classpath
+.settings/
+
+# Compiled files
+
+*.class
+
+# Maven
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+# Packaged files
+
+*.jar
+*.war
+
+# Spring profiles / local configs
+
+application-local.properties
+
+# Node dependencies
+
+node_modules/
+
+# Build output
+
+dist/
+build/
+
+# NPM/Yarn logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
